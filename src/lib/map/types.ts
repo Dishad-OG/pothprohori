@@ -56,3 +56,5 @@ export interface MapEngine {
   invalidate(): void;
   destroy(): void;
 }
+
+export type MapApi = any;
